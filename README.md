@@ -2,6 +2,9 @@ I am an honors CS undergrad at Penn State working on AI/ML systems and static an
 
 ### My Research
 
+- **RootSink: Reproducible C/C++ Crashes with Tested Repair Sites**  
+  **Under review at MSR 2027**&nbsp;&nbsp;&nbsp;[code →](https://github.com/SuryanshSS1011/RootSink)&nbsp;&nbsp;[data ↗](https://doi.org/10.5281/zenodo.24068722)
+
 - **Match Your Loss to Your Cost: Asymmetric Losses and Conformal Capacity Bands for Backbone Traffic Forecasting**  
   **Working paper**&nbsp;&nbsp;&nbsp;[code →](https://github.com/SuryanshSS1011/match-loss-to-cost)
 
