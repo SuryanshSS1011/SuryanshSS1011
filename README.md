@@ -1,4 +1,4 @@
-I am an honors CS undergrad at Penn State working on AI/ML systems and static analysis, and their safe, secure, and reliable deployment. I have also recently started [contributing to open source](https://github.com/SuryanshSS1011/github-contribution-log).
+I work on understanding AI/ML systems and towards their safe, secure, and reliable deployment. I also study software testing and evaluation, and [contribute to open source](https://github.com/SuryanshSS1011/github-contribution-log).
 
 ### My Research
 
